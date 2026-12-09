@@ -1,7 +1,7 @@
 # SKANPro: bản cài và bản cập nhật
 
-**Tải SKANPro cho Windows 11:** [SKANPro-Setup.exe](https://github.com/skan4life/skanpro-releases/raw/main/releases/0.4.1/SKANPro-Setup.exe)
-(phiên bản 0.4.1, 11,3 MB, [có gì mới](releases/0.4.1/NOTES.md)).
+**Tải SKANPro cho Windows 11:** [SKANPro-Setup.exe](https://github.com/skan4life/skanpro-releases/raw/main/releases/0.4.2/SKANPro-Setup.exe)
+(phiên bản 0.4.2, 11,4 MB, [có gì mới](releases/0.4.2/NOTES.md)).
 
 Mở tệp, chọn ổ đĩa hoặc thư mục, bấm **Cài đặt**. Windows có thể báo
 "Windows đã bảo vệ máy tính của bạn" vì tệp chưa có chữ ký của nhà phát
